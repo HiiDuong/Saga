@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "InventoryService.Controllers.InventoryController",
+    "Method": "Release",
+    "RelativePath": "api/Inventory/release",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InventoryService.Controllers.InventoryController",
+    "Method": "Reserve",
+    "RelativePath": "api/Inventory/reserve",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
